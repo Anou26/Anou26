@@ -24,7 +24,7 @@
 <div align="center">
   <div style="display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 10px; justify-content: center;">
 
-  <a href="https://www.linkedin.com/in/anoushkamergoju/">
+  <a href="https://www.linkedin.com/in/anoumergoju/">
       <img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&labelColor=0e76a8" alt="LinkedIn Badge" style="border-radius: 15px;">
     </a>
 
