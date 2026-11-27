@@ -24,33 +24,10 @@
 <div align="center">
   <div style="display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 10px; justify-content: center;">
 
-  <a href="https://anou.vercel.app/">
-      <img src="https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=Vercel&logoColor=white&labelColor=000000" alt="Portfolio Badge" style="border-radius: 15px;">
-    </a>
-
-   <a href="mailto:amergoju@syr.edu">
-      <img src="https://img.shields.io/badge/-Outlook-0078D4?style=flat-square&logo=Microsoft-Outlook&logoColor=white&labelColor=0078D4" alt="Outlook Badge" style="border-radius: 15px;">
-    </a>
-
   <a href="https://www.linkedin.com/in/anoushkamergoju/">
       <img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&labelColor=0e76a8" alt="LinkedIn Badge" style="border-radius: 15px;">
     </a>
 
-  <a href="https://leetcode.com/u/AnouMer/">
-      <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=LeetCode&logoColor=black&labelColor=FFA116" alt="LeetCode Badge" style="border-radius: 15px;">
-    </a>
-
-  <a href="https://coderspacket.com/contributor/Anoushka">
-      <img src="https://img.shields.io/badge/-CodersPacket-1E90FF?style=flat-square&logo=CodersPacket&logoColor=white&labelColor=1E90FF" alt="CodersPacket Badge" style="border-radius: 15px;">
-    </a>
-
-  <a href="https://public.tableau.com/app/profile/anoushka.mergoju/vizzes">
-      <img src="https://img.shields.io/badge/-Tableau-E97627?style=flat-square&logo=Tableau&logoColor=white&labelColor=E97627" alt="Tableau Badge" style="border-radius: 15px;">
-    </a>
-
-  <a href="https://www.kaggle.com/anoushkamergoju">
-      <img src="https://img.shields.io/badge/-Kaggle-20BEFF?style=flat-square&logo=Kaggle&logoColor=white&labelColor=20BEFF" alt="Kaggle Badge" style="border-radius: 15px;">
-    </a>
 
   <a href="https://medium.com/@anoushkamergoju">
       <img src="https://img.shields.io/badge/-Medium-12100E?style=flat-square&logo=Medium&logoColor=white&labelColor=12100E" alt="Medium Badge" style="border-radius: 15px;">
