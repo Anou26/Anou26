@@ -8,10 +8,6 @@
   Hi there! I'm Anoushka Mergoju!
 </h1>
 
-<h3 align="center">
-<img src="https://media.giphy.com/media/QVxVj0t3w2IFslFKxs/giphy.gif" width="35" height="35" align="center"> Machine Learning, Data Engineering and Software Engineering <img src="https://media.giphy.com/media/QVxVj0t3w2IFslFKxs/giphy.gif" width="35" height="35" align="center">
-</h3>
-
 <p align="center">
   <!-- Profile Views Badge -->
   <img src="https://komarev.com/ghpvc/?username=Anou26&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views Badge" style="margin: 0 10px;" />
