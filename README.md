@@ -8,6 +8,10 @@
 </h1>
 
 <p align="center">
+  <b>Software Engineer · AI Tinkerer</b>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Anou26&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views Badge" />
   <img src="https://img.shields.io/badge/Pronouns-She%2FHer-0e75b6?style=flat&labelColor=0e75b6&color=blue" alt="Pronouns Badge" />
 </p>
