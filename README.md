@@ -39,18 +39,20 @@
 <img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="100%" alt="Rainbow divider">
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWU2NTBqZjltdGU0NXhvczlla3Vsd3BmcnYzcG04eHA5MXV4MGNiMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gdWuHK4952QBq/giphy.gif" height="250" alt="Animated GIF">
-      </td>
-      <td align="center" width="50%">
-        <a href="https://open.spotify.com/user/31r3tz3s65cwvwypi3mfr46zkztm">
-          <img src="https://spotify-recently-played-readme.vercel.app/api?user=31r3tz3s65cwvwypi3mfr46zkztm&count=5" height="250" alt="Spotify Recently Played">
-        </a>
-      </td>
-    </tr>
-  </table>
+  <a href="https://open.spotify.com/user/31r3tz3s65cwvwypi3mfr46zkztm">
+    <img
+      src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWU2NTBqZjltdGU0NXhvczlla3Vsd3BmcnYzcG04eHA5MXV4MGNiMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gdWuHK4952QBq/giphy.gif"
+      height="250"
+      alt="Animated GIF"
+    >
+  </a>
+  <a href="https://open.spotify.com/user/31r3tz3s65cwvwypi3mfr46zkztm">
+    <img
+      src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31r3tz3s65cwvwypi3mfr46zkztm"
+      height="250"
+      alt="Spotify Recently Played"
+    >
+  </a>
 </div>
 
 <br>
